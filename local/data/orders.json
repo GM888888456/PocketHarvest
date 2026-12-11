@@ -1,0 +1,26 @@
+[
+  {
+    "crop": "lettuce",
+    "min_qty": 2,
+    "max_qty": 6,
+    "reward_mult": 1.6
+  },
+  {
+    "crop": "tomato",
+    "min_qty": 2,
+    "max_qty": 4,
+    "reward_mult": 1.5
+  },
+  {
+    "crop": "strawberry",
+    "min_qty": 1,
+    "max_qty": 3,
+    "reward_mult": 1.8
+  },
+  {
+    "crop": "corn",
+    "min_qty": 1,
+    "max_qty": 2,
+    "reward_mult": 1.7
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "lettuce": {
+    "label": "生菜",
+    "seed_cost": 20,
+    "grow_days": 2,
+    "base_price": 45,
+    "yield": 2
+  },
+  "tomato": {
+    "label": "番茄",
+    "seed_cost": 40,
+    "grow_days": 3,
+    "base_price": 100,
+    "yield": 3
+  },
+  "strawberry": {
+    "label": "草莓",
+    "seed_cost": 60,
+    "grow_days": 4,
+    "base_price": 150,
+    "yield": 2
+  },
+  "corn": {
+    "label": "玉米",
+    "seed_cost": 80,
+    "grow_days": 5,
+    "base_price": 220,
+    "yield": 3
+  }
+}

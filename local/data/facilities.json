@@ -1,0 +1,22 @@
+{
+  "flower_garden": {
+    "label": "花坛",
+    "cost": 500,
+    "attraction": 6
+  },
+  "camp_site": {
+    "label": "露营 field",
+    "cost": 800,
+    "attraction": 10
+  },
+  "sports_gym": {
+    "label": "运动设施",
+    "cost": 1500,
+    "attraction": 18
+  },
+  "hot_air_balloon": {
+    "label": "热气球",
+    "cost": 3000,
+    "attraction": 35
+  }
+}

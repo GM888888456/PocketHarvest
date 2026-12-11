@@ -1,0 +1,29 @@
+{
+  "chicken": {
+    "label": "鸡",
+    "cost": 300,
+    "product": "egg",
+    "product_label": "鸡蛋",
+    "product_price": 50,
+    "mature_days": 1,
+    "produce_every": 1
+  },
+  "sheep": {
+    "label": "绵羊",
+    "cost": 900,
+    "product": "wool",
+    "product_label": "羊毛",
+    "product_price": 120,
+    "mature_days": 2,
+    "produce_every": 2
+  },
+  "cow": {
+    "label": "奶牛",
+    "cost": 1200,
+    "product": "milk",
+    "product_label": "牛奶",
+    "product_price": 160,
+    "mature_days": 3,
+    "produce_every": 2
+  }
+}
