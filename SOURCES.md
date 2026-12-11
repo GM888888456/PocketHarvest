@@ -21,15 +21,19 @@
 | — | 开发者授权 IPA | **未发现** |
 | — | 来源可验证的第三方 IPA | **未发现** |
 
-**检索过程记录（真实执行）：**
-- 使用名称：晴空农场物语 / Pocket Harvest / 大空ヘクタール農園 / Kairosoft Pocket Harvest / App Store ID 830201595 / 876290893。
-- 检索渠道：360 搜索（间歇可用）、Bing（结果降级）、DuckDuckGo（不可达）、archive.org（不可达）、GitHub（不可达）。
-- 结果：
-  - 360/Bing 仅返回介绍页、攻略、Steam/豆瓣/Xbox 页面，**无实际 IPA 文件下载源**。
-  - 多个"下载站"页面为 APK/攻略聚合，**非 iOS IPA**。
-  - archive.org / GitHub（常见 IPA 存档聚集地）当前网络**不可达**，无法进一步检索。
+**检索过程记录（真实执行；2026-12-11 智慧体权限开通后补充 archive.org/GitHub 复核）：**
+- 使用名称：晴空农场物语 / Pocket Harvest / 大空ヘクタール農園 / Kairosoft Pocket Harvest / App Store ID 830201595 / 876290893 / Bundle `com.kairosoft.gm103`。
+- 检索渠道与结果：
+  - **archive.org**（现已可达）：搜 "Kairosoft" 命中 25 条，含其它开罗游戏 iOS IPA（`ios-ipa-com.kairosoft.gm25el` HSS Lite、`gm08el`、`gm29` 名門ポケット学院2、`gm85` お住まい夢物語等），**但搜 "gm103" / "com.kairosoft.gm103" / "Pocket Harvest" / "大空ヘクタール農園" 均 0 命中** → 存档站未收录本作。
+  - **GitHub**（现已可达）：仓库搜索 "Pocket Harvest ipa"/"kairosoft ipa"/"gm103" 均 0（唯一命中为本项目自建仓库）；代码搜索 Bundle `com.kairosoft.gm103` 0 命中。Kairosoft 相关仓库多为 clone/解包（GameDevStory-Decomp 等），非本作 IPA。
+  - 360/Bing（此前）：仅介绍页/攻略/Steam/豆瓣/Xbox，无 IPA 文件源。
+- **结论：可达来源中无本作第三方 IPA。**
 
-**结论：当前未找到任何 A/B/C 级 IPA 来源。** 阻塞原因：网络出口受限 + 未发现发布者。
+**获取本作的可行路径（无现成直链时）：**
+1. 官方 JP/US App Store 购买后，用 **iMazing / Sideloadly / Appdb** 等工具凭已购 Apple ID 提取 IPA（带 FairPlay，多数开罗游戏可正常重签）。
+2. 继续在不尽相同的 IPA 存档站检索（本环境出口有限）。
+
+**结论：当前未找到任何 A/B/C 级 IPA 直链。** 阻塞原因：可达存档站未收录本作 + 未发现发布者。
 
 ## 3. 第三方网页来源（D 级，仅介绍）
 
